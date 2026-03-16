@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Chặn file build của Web
+dist/
+
+# Chặn file cài đặt .exe của Electron
+release/
+release-builds/
+dist-electron/
